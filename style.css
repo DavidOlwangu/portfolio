@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+.main_Header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: royalblue;
+    gap: 20px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 50px;
+
+}
+.search_input {
+    background: hwb(0 98% 2%);
+    border: 1px solid #f8f9fa;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 12px;
+    padding-right: 3px;
+    border-radius: 20px;
+    color: rgb(1, 71, 17);
+    outline: none;
+    width: 130px;
+}
+.cv_btn {
+    background-color: hwb(0 98% 2%);
+    color: rgb(1, 71, 17);
+    border: 1px solid #f8f9fa;
+    border-radius: 20px;
+    padding: 3px;
+    font-weight: 600;
+    width: 115px;
+}
+.cv_btn:hover{
+    font-weight:700;
+}
+.topBar {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    background-color: blue;
+    font-size: large;
+    font-weight: 600;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.leftNav {
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 30px;
+}
+.rightNav {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+    padding-right: 20px;
+    gap: 60px;
+    
+}
+.nav_link {
+    color: white;
+    text-decoration: none;
+}
+.nav_link:hover {
+    text-decoration: underline;
+    font-weight: bold;
+    color: rgb(219, 233, 218);
+}
+
+/*Profile pic & description style */
+.profile_row {
+    background-color: rgb(221, 221, 221);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 120px;
+    padding-right: 100px;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    gap: 80px;
+    
+}
+/*Profile_pic*/
+.profile_pic {
+    width: 250px;
+    height: 170px;
+    border: 1px solid #817fa8;
+    border-radius: 50px; /*Truns container into a circle*/
+    overflow: hidden; /* Hides edges of the image */
+}
+.profile_pic img {
+    width: 100%; /* W & H enables fitting into container fully*/
+    height: 100%;
+    object-fit: cover; /*No stretching  outside container*/
+}
+/*Description on left*/
+.profile_text h2, a{
+    text-align: center;
+    text-decoration: dotted;
+   color: rgb(255, 0, 242);
+}
+#view_btn {
+    text-decoration: none;
+    background-color: blue;
+    color: white;
+    outline: #2b18df;
+    border: 1px solid #2b18df;
+}
+
+
+
+
+footer{
+    background-color: rgb(13, 13, 80);
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+.upperFooter {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.lowerFooter{
+    margin-top: 10px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}

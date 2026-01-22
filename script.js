@@ -1,0 +1,3 @@
+function donwloadCV(){
+    window.print();
+}
