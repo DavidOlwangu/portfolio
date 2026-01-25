@@ -98,7 +98,6 @@ body {
 /*Description on left*/
 .profile_text h2, a{
     text-align: center;
-    text-decoration: dotted;
    color: rgb(255, 0, 242);
 }
 #view_btn {
@@ -109,7 +108,55 @@ body {
     border: 1px solid #2b18df;
 }
 
-
+/*About Section*/
+#about {
+    background-color: #f8f9fa;
+    padding: 10px 10px;
+    font-family: sans-serif;
+}
+.about_container {
+    max-width: 1100px; /* Prevents text from stretching too wide on large screens */
+    margin: 0 auto; /* Centers the container */
+}
+.about_title {
+    text-align: center;
+    color: rgb(0, 0, 128);
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.about_grid {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+.about_card {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba (0, 0, 0, 0.05);
+    border-top: 4px solid #2b18df;
+    transition: transform 0.3s ease;
+}
+.about_card:hover {
+    transform: translateY(-5px);
+}
+.about_card h3{
+    color: #2b18df;
+    font-size: 1.2rem;
+   margin-bottom: 15px;
+}
+.about_card p {
+    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #555;
+}
+/* Responsive: Stack columns on mobile*/
+@media (max-width: 768px){
+    .about_grid {
+        flex-direction: column;
+    }
+}
 
 
 footer{
