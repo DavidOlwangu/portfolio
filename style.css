@@ -135,7 +135,8 @@ body {
     padding: 25px;
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba (0, 0, 0, 0.05);
-    border-top: 4px solid #2b18df;
+    border-top: 3px solid #2b18df;
+    border-bottom: 3px solid #2b18df;
     transition: transform 0.3s ease;
 }
 .about_card:hover {
@@ -144,7 +145,7 @@ body {
 .about_card h3{
     color: #2b18df;
     font-size: 1.2rem;
-   margin-bottom: 15px;
+   margin-bottom: 5px;
 }
 .about_card p {
     line-height: 1.6;
@@ -158,6 +159,55 @@ body {
     }
 }
 
+/* Skills section */
+#skills {
+    background-color: #f8f9fa;
+    padding: 10px 10px;
+    font-family: sans-serif;
+}
+.skills_container {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.skills_title{
+   text-align: center;
+   color: rgb(0, 0, 128);
+   font-size: 2.5rem;
+   margin-bottom: 10px;
+}
+.skills_grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+}
+.skills_card {
+    flex: 0 0 25%;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba (0, 0, 0, 0.05);
+    border-top: 3px solid #2b18df;
+    transition: transform 0.3s ease;
+}
+.skills_card:hover {
+    transform: translateY(-5px);
+}
+.skills_card img{
+    height: 70x;
+    width: 70px;
+    padding-left: 125px;
+}
+.skills_card h3 {
+    color: #2b18df;
+    font-size: 0.3 rem;
+    margin-bottom: 2px;
+    text-align: center;
+}
+.skills_card p{
+    font-size: 0.95rem;
+    color: #555;
+}
 
 footer{
     background-color: rgb(13, 13, 80);
