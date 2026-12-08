@@ -1,34 +1,72 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>My Portfolio</title>
         <meta name="CHARSET UTF-8">
+        <!--Makes website responsive to on phones, tablets and desktops-->
         <meta name="viewpoint" content="device=width-device initial-scale=1.0">
+        <!--Website description for search engines-->
+        <meta name="description" content="David Olwangu professional portfolio showcasing 
+        information Science, Records management, IT and TVET training interest.">  
+        <title> David Olwangu | Professional Portfolio</title>
         <link rel="stylesheet" href="style.css">
+
+        <!--Loads google fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+        <!--Connects JavaScript file after HTML parsing-->
+        <script src="script.js"></script>
     </head>
     <body>
+        <!--Accessibility link allows keyboard users to skip navigation-->
+        <a class="skip-link" href="#home">Skip to main content</a>
+
         <!--Header-->
         <header class="main_Header">
-            <div class="search_container">
-                <input class="search_input" type="text" placeholder="Search...">
-            </div>
-            <img src="" alt="theme icon">
-            <button class="cv_btn" onclick="downloadCV()"> Download CV </button>
-        </header>
 
-        <!--Navbar-->
-        <nav class="topBar">
-            <div class="leftNav">
-                <a class="nav_link" href="#home">Home</a>
-            </div>
-            <div class="rightNav">
+            <!--Logo/Personal brand-->
+            <a href="#home" class="logo">
+                David<span>Olwangu.</span>
+            </a>
+
+        <!--Navigation menu-->
+        <nav class="navigation" id="navigation">
+                <a class="nav_link active" href="#home">Home</a>
                 <a class="nav_link" href="#about">About</a>
                 <a class="nav_link" href="#skills">Skills</a>
                 <a class="nav_link" href="#projects">Projects</a>
-                <a class="nav_link" href="#recommendations">Recommendations</a>
-                <a class="nav_link" href="#getintouch">Get In Touch</a>
-            </div>
+                <a class="nav_link" href="#contact">Contact</a>
         </nav>
+        <!--Header action buttons-->
+        <div>
+            <button 
+                class="theme-toggle"
+                id="themeToggle"
+                type="button"
+                title="Change theme">
+
+                <span id="themeIcon" arid-hidden="true">☾</span>
+            </button>
+
+            <!--Download the CV stored in assets folder-->
+            <a href="assets/Updated Curriculum Vitae.pdf"
+                class="cv-button"
+                download="Updated Curriculum Vitae.pdf">
+                Download CV
+                <span aria-hidden="true">!</span>
+            </a>
+
+            <!--Mobile navigation button-->
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+        </div>
 
         <!-- Main body -->
         <section id="home">
@@ -86,7 +124,7 @@
                     <div class="about_card">
                         <h3> Current Trajectory</h3>
                         <p>
-                            In December 2025, DevCareer granted with a scholarship thruogh Coursera to study any course of my choice. 
+                            In December 2025, DevCareer granted with a scholarship through Coursera to study any course of my choice. 
                             I embarked on a journey to be a fullstack JavaScript Developer. The course is comprehensive and includes hands-on practice. 
                             So far l have learnt and built projects with HTML5, CSS3 and JavaScript.
                         </p>
@@ -96,6 +134,52 @@
                 
             </div>
         </section>
+
+        <!--Education journey-->
+        <section id="about">
+            <div class="about_container">
+                <h2 class="about_title">Education Journey</h2>
+
+                <div class="about_grid">
+                    <div class="about_card">
+                        <h3>Primary Education</h3>
+                        <p> I began studies at Emusutswi Primary School at the age of 5 years. 
+                            Life was tough back, but l was determined to succeed. I completed 
+                            my primary education in 2013 with a C+ grade.
+                        </p>
+                    </div>
+                    <div class="about_card">
+                        <h3>Secondary Education</h3>
+                        <p>
+                            I joined St. Pauls Lugari Boys after completing my primary education. l was a bright student determined
+                            to make my parents pride, position 2 or 3 in class exams. 
+                            While in form 3, l was appointed deputy school captain. I recruit to confess wasn't wise enough to balance studies
+                            and leadership roles. This made me drop my grade. I completed in 2017 with a C plain. My parents were disappointed 
+                            and encouraged me to repeat but from a different school. I joined Ebwambwa Secondary School
+                            in Kakamega where l completed my secondary education with a C+ in KCSE.
+                        </p>
+                    </div>
+                    <div class="about_card">
+                        <h3>University Education</h3>
+                        <p> Early March l received admission letter to study bachelor's degree in Information Science at the Technical University of Mombasa.
+                            I had never visited Coast before so excitement hit me and l saw it as an opportunity to explore the Coast. Being brought up in Godly family,
+                            I feared to associate with shaggy men and drug users. I only flock with those of same feathers. It helped to focus on my studies to the end 
+                            when l graudated with a 2nd Class Honors in December 2024.
+                        </p>
+                    </div>
+                    <div class="about_card">
+                        <h3>Pedagogical Experience</h3>
+                        <p>
+                            Immediately after graduation l had alot of expectation of employment but it wasn't easy. I made up my mind instead of wasting time
+                             l should join Kenya School of TVET for a pedagogical course to be a TVET trainer in Information Science. Right now, am taking Module three
+                             of this course, Diploma in Technical Trainer (Informatin Studies - CBET). By God's grace l will be graduating next year, 2027, December as 
+                             a certified technical trainer.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
 
         <!--Skills section-->
         <section id="skills">
