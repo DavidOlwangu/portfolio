@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta name="CHARSET UTF-8">
+        <meta charset="UTF-8">
         <!--Makes website responsive to on phones, tablets and desktops-->
-        <meta name="viewpoint" content="device=width-device initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <!--Website description for search engines-->
         <meta name="description" content="David Olwangu professional portfolio showcasing 
-        information Science, Records management, IT and TVET training interest.">  
+        information Science, Records management, IT and TVET training interest.">
+        <meta name="author" content="David Olwangu">
+        <meta name="theme-color" content="#102a43">
+
         <title> David Olwangu | Professional Portfolio</title>
+
         <link rel="stylesheet" href="style.css">
 
         <!--Loads google fonts-->
@@ -16,170 +20,239 @@
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
         <!--Connects JavaScript file after HTML parsing-->
-        <script src="script.js"></script>
+        <script src="script.js" defer></script>
     </head>
     <body>
+        <!--Reading progress indicator controlled by Javascript-->
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
         <!--Accessibility link allows keyboard users to skip navigation-->
         <a class="skip-link" href="#home">Skip to main content</a>
 
-        <!--Header-->
-        <header class="main_Header">
+        <!--Website header and primary navigation-->
+        <header class="site-header">
 
             <!--Logo/Personal brand-->
-            <a href="#home" class="logo">
+            <a href="#home" class="logo" aria-label="David Olwangu home">
                 David<span>Olwangu.</span>
             </a>
 
-        <!--Navigation menu-->
-        <nav class="navigation" id="navigation">
+            <!--Navigation menu-->
+            <nav class="navigation" id="navigation" aria-label="Main navigation">
                 <a class="nav_link active" href="#home">Home</a>
                 <a class="nav_link" href="#about">About</a>
+                <a class="nav_link" href="#education">Education</a>
                 <a class="nav_link" href="#skills">Skills</a>
                 <a class="nav_link" href="#projects">Projects</a>
                 <a class="nav_link" href="#contact">Contact</a>
-        </nav>
-        <!--Header action buttons-->
-        <div>
+            </nav>
+
+            <!--Header action buttons-->
+            <div class="header-actions">
+                <!-- Search filters portfolio cards and sections-->
+                <label class="visually-hidden" for="site">Search this portfolio</label>
+             <input
+                class="site-search"
+                id="siteSearch"
+                type="search"
+                placeholder="Search..."
+                autocomplete="off"
+            >
+
+            <!--Theme button switches between light and dark appearance-->
             <button 
-                class="theme-toggle"
+                class="icon-button theme-toggle"
                 id="themeToggle"
                 type="button"
-                title="Change theme">
+                aria-label="Switch to dark theme"
+                title="Change colour theme"
+                >
 
                 <span id="themeIcon" arid-hidden="true">☾</span>
             </button>
 
             <!--Download the CV stored in assets folder-->
-            <a href="assets/Updated Curriculum Vitae.pdf"
-                class="cv-button"
-                download="Updated Curriculum Vitae.pdf">
-                Download CV
-                <span aria-hidden="true">!</span>
-            </a>
+                <a href="assets/Updated Curriculum Vitae.pdf"
+                    class="cv-button"
+                    download="Updated Curriculum Vitae.pdf"
+                >
+                    Download CV<span aria-hidden="true">!</span>
+                </a>
 
-            <!--Mobile navigation button-->
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false">
-                ☰
-            </button>
-        </div>
+                <!--Mobile navigation button-->
+                <button
+                    class="icon-button menu-toggle"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navigation"
+                >
+                    <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </header>
 
         <!-- Main body -->
-        <section id="home">
+        <section class="hero section" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">INFORMATION SCIENCE • DIGITAL SKILLS • TVET</p>
+                <h1>Hello, I'm <span>David Olwangu</span></h1>
+                <h2 class="hero-role">
+                    I am an aspiring <span id="typingText">TVET Trainer</span><span class="typing-cursor" aria-hidden="true">|</span>
+                </h2>
+                <p>
+                    I am Information Science graduate with an interest in records 
+                    and archives management, information technology and competency-based 
+                    training. I am developing practical digital skills and pedagogical 
+                    knowledge to support effective learning and information management.
+                </p>
 
-            <!--Profile photo-->
-            <div class="profile_row">
-
-                <div class="profile_pic">
-
-                    <!--Main Body profile-->
-                    <img src="images/profile_img.jpg" alt="profile_pic">
+                <div class="hero-actions">
+                    <a class="primary-button" href="#projects">Explore My Work</a>
+                    <a>Get In Touch</a>
                 </div>
 
-                <!--Main Body right description-->
-                <div class="profile_text">
-                    <h2>Hi, It's Dave</h2>
-                    <p> I am an experienced fullstack JavaScript software developer. I built intuitive softwares 
-                        using different tech stack such as HTML5, CSS3, JS, React, Node.js, Tailwind CSS, Vite, 
-                        Expo, SQL, MongoDB etc.
-                    </p>
-                    <p>
-                        I have been in the industry for 5years building websites and applications.Working both part 
-                        time & remotely depending on the project.
-                    </p>
-
-                    <!--View Work Button-->
-                    <a id="view_btn" href="">View My Work</a>
+                <div class="hero-facts" aria-label="Professional highlights">
+                    <div>
+                        <strong>2024</strong>
+                        <span>BSc. Information Science</span>
+                    </div>
+                    <div>
+                        <strong>2025</strong>
+                        <span>Software development learning</span>
+                    </div>
+                    <div>
+                        <strong>2026</strong>
+                        <span> TVET Pedagogical Training </span>
+                    </div>
                 </div>
-                
+            </div>
+
+            <div class="hero-image-wrap">
+                <!--Keep your profile image at image/profile_img.jpg-->
+                <img
+                    class="profile-image"
+                    src="images/profile_img.jpg"
+                    alt="portrait of David Olwangu"
+                >
+                <div class="image-caption">
+                    <span class="caption-dot"></span>
+                    Learning, growing and sharing knowledge is my passion.
+                </div>
             </div>
         </section>
         
         <!--About Me Section-->
-        <section id="about">
-            <div class="about_container">
-                <h2 class="about_title"> About Me</h2>
+        <section section="section section-alt" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2> About Me</h2>
+                <p>A brief overview of my academic background and professional development.</p>
+            </div>
 
-                <div class="about_grid">
-                    <div class="about_card">
-                        <h3> Academic Foundation</h3>
-                        <p> 
-                        I am a graduate of BSc. Information Science, with specialization in records and 
-                        archive management, from the Technical Univeristy of Mombasa. I was officially 
-                        awarded Bachelors degree in December, 2024.
-                        </p>
-                    </div>
-                    <div class="about_card">
-                        <h3>Software Discovery</h3>
-                        <p> 
-                            In March 2025 I was awarded a scholarship in Software Development by KIEP-SKIES 
-                            in partnership with the Ministry of Industry Trade and Investment. This foundation 
-                            built a strong desire and framework to further my knowledge in software development.
-                         </p>
-                    </div>
-                    <div class="about_card">
-                        <h3> Current Trajectory</h3>
-                        <p>
-                            In December 2025, DevCareer granted with a scholarship through Coursera to study any course of my choice. 
-                            I embarked on a journey to be a fullstack JavaScript Developer. The course is comprehensive and includes hands-on practice. 
-                            So far l have learnt and built projects with HTML5, CSS3 and JavaScript.
-                        </p>
-                    </div>
-                   
-                </div>
-                
+            <div class="card_grid three-columns searchable-group">
+                <article class="info-card searchable-card">
+                    <span class="card-number">01</span>
+                    <h3>Academic Foundation</h3>
+                    <p>
+                        I am a graduate of Bachelor of Science in Information Science,
+                        specializing in records and archives management, from the
+                         Technical Univerisyt of MOmbasa. I was awarded my degree in December 2024.
+                    </p>
+                </article>
+                <article class="info-card searchable-card">
+                    <span class="card-number">02</span>
+                    <h3>Software Development</h3>
+                    <p>
+                        In March 2025, I received a scholarship in software development
+                        through KIEP-SKIES in partnership with the Ministry of Industry, Trade and Investment.
+                        This opportunity strengthened my interest in technology and continued learning.
+                    </p>
+                </article>
             </div>
         </section>
 
-        <!--Education journey-->
-        <section id="about">
-            <div class="about_container">
-                <h2 class="about_title">Education Journey</h2>
+        <!--EDUCATION JOURNEY: A separate section with its own unique ID-->
+        <section class="section" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">MY DEVELOPMENT</p>
+                <h2>Education Journey</h2>
+                <p>Important stages that have shaped my academic and professional direction.</p>
+            </div>
 
-                <div class="about_grid">
-                    <div class="about_card">
-                        <h3>Primary Education</h3>
-                        <p> I began studies at Emusutswi Primary School at the age of 5 years. 
-                            Life was tough back, but l was determined to succeed. I completed 
-                            my primary education in 2013 with a C+ grade.
-                        </p>
+            <div class="timeline searchable-group">
+                <article class="timeline-item searchable-card">
+                    <div class="timeline-marker">
+                        01
                     </div>
-                    <div class="about_card">
-                        <h3>Secondary Education</h3>
+                        <div class="timeline-content">
+                            <span class="timeline-period">Primary education • Completed 2013</span>
+                            <h3>Emusutswi Primary School</h3>
+                            <p>
+                                I began my studies at Emusutswi Primary School at the age
+                                of five. Although the journey came with challenges, I was remained
+                                determined to progress. I completed my primary education in 2013 with a C+ grade.
+                            </p>
+                        </div>
+                </article>
+
+                <article class="timeline-item searchable-card">
+                    <div class="timeline marker">02</div>
+                    <div>
+                        <span class="timeline-period">Secondary education • 2014–2017</span>
+                        <h3>St. Paul's Lugari Boys</h3>
                         <p>
-                            I joined St. Pauls Lugari Boys after completing my primary education. l was a bright student determined
-                            to make my parents pride, position 2 or 3 in class exams. 
-                            While in form 3, l was appointed deputy school captain. I recruit to confess wasn't wise enough to balance studies
-                            and leadership roles. This made me drop my grade. I completed in 2017 with a C plain. My parents were disappointed 
-                            and encouraged me to repeat but from a different school. I joined Ebwambwa Secondary School
-                            in Kakamega where l completed my secondary education with a C+ in KCSE.
+                            I joined St. Pual's Lugari Boys after completing primary school. 
+                            I was an active learner and served as deputy school captain while in Form Three.
+                            Balancing leadership responsibilities and academics was challenging, and my
+                            performance was affected. I completed my studies in 2017 with a C plain.
                         </p>
                     </div>
-                    <div class="about_card">
-                        <h3>University Education</h3>
-                        <p> Early March l received admission letter to study bachelor's degree in Information Science at the Technical University of Mombasa.
-                            I had never visited Coast before so excitement hit me and l saw it as an opportunity to explore the Coast. Being brought up in Godly family,
-                            I feared to associate with shaggy men and drug users. I only flock with those of same feathers. It helped to focus on my studies to the end 
-                            when l graudated with a 2nd Class Honors in December 2024.
-                        </p>
-                    </div>
-                    <div class="about_card">
-                        <h3>Pedagogical Experience</h3>
+                </article class="timeline-item searchable-card">
+                <article>
+                    <div class="timeline-marker">03</div>
+                    <div class="timeline-content">
+                        <span class="timeline-period">Secondary education • KCSE</span>
+                        <h3>Ebwambwa Secondary School</h3>
                         <p>
-                            Immediately after graduation l had alot of expectation of employment but it wasn't easy. I made up my mind instead of wasting time
-                             l should join Kenya School of TVET for a pedagogical course to be a TVET trainer in Information Science. Right now, am taking Module three
-                             of this course, Diploma in Technical Trainer (Informatin Studies - CBET). By God's grace l will be graduating next year, 2027, December as 
-                             a certified technical trainer.
+                            After my first secondary experience, l joijedn Ebwambwa Secondary School
+                            in Kakamega, where l continued working towards my academic goals and completed
+                            my KCSE with a C+ grade.
                         </p>
                     </div>
-                </div>
+                </article>
+
+                <article class="timeline-item searchable-card">
+                    <div class="timeline-marker">04</div>
+                    <div class="timeline-content">
+                        <span class="timeline-period">University education • 2020–2024</span>
+                        <h3>Technical University of Mombasa</h3>
+                        <p>
+                            I receiced admission to pursue a Bachelor of Science in Information Science at the
+                            Technical Univeristy of Mombasa. Studying at the Coast gave me an opportunity to grow
+                            academically and personally. I graduated in December 2024 with second class honors.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item searchable-card">
+                    <div class="timeline-marker">05</div>
+                    <div class="timeline-content">
+                        <span class="timeline-period">Professional training • 2026–2027</span>
+                        <h3>Kenya School of TVET</h3>
+                        <p>
+                            After graduation, I chose to pursue pedagogical training
+                            at the Kenya School of TVET to prepare for a career as a
+                            technical trainer in Information Studies. I am currently
+                            undertaking the Diploma in Technical Trainer programme
+                            (Information Studies – CBET), Module Three. I aim to
+                            complete the programme in December 2027.
+                        </p>
+                    </div>
+                </article>
             </div>
         </section>
-
 
         <!--Skills section-->
         <section id="skills">
