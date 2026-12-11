@@ -255,77 +255,152 @@
         </section>
 
         <!--Skills section-->
-        <section id="skills">
-            <div class="skills_container">
+        <section class="section section-alt" id="skills">
+            <div class="section-heading">
 
-                <h2 class="skills_title">SKILLS</h2>
+                <p class="eyebrow"> Current Trajectory</p>
 
-                <div class="skills_grid">
+                <h2>Skills & Learning Area</h2>
 
-                    <!--HTML-->
-                    <div class="skills_card">
-                        <img src="images/html5.png">
-                        <h3>HTML</h3>
-                        <P>3 years of experience</P>
-                    </div>
-
-                    <!--CSS-->
-                    <div class="skills_card">
-                        <img src="images/CSS3.png">
-                        <h3>CSS</h3>
-                        <P>3 years of experience</P>
-                    </div>
-
-                    <!--JavaScript-->
-                    <div class="skills_card">
-                        <img src="images/js.jpeg">
-                        <h3>JavaScript</h3>
-                        <P>3 years of experience</P>
-                    </div>
-
-                    <!--React-->
-                    <div class="skills_card">
-                        <img src="images/react.png">
-                        <h3>React</h3>
-                        <P>3 years of experience</P>
-                    </div>
-
-                    <!--Node.js-->
-                    <div class="skills_card">
-                        <img src="images/node.png">
-                        <h3>Node.js</h3>
-                        <P>3 years of experience</P>
-                    </div>
-                    
-                    <!--Python-->
-                    <div class="skills_card">
-                        <img src="">
-                        <h3>Python</h3>
-                        <P>3 years of experience</P>
-                    </div>
-
-                    <!--Django-->
-                    <div class="skills_card">
-                        <img src="images/Django.png">
-                        <h3>Django</h3>
-                        <P>3 years of experience</P>
-                    </div>
-
-                    <!--Kotlin-->
-                    <div class="skills_card">
-                        <img src="images/Kotlin.jpg">
-                        <h3>Kotlin</h3>
-                        <p>3 years of experience</p>
-                    </div>
-
-                    <!--PHP-->
-                    <div class="skills_card">
-                        <img src="images/Php.jpg">
-                        <h3>PHP</h3>
-                        <P>3 years of experience</P>
-                    </div>
-                </div>
+                <p>Areas of knowledge and technology that form part of my learning journey.</p>
             </div>
+            <div class="skills-grid searchable-group" id="skillsGrid">
+                <article class="skill-card searchable-card" data-category="web">
+                    <img src="images/html5.png" alt="" loading="lazy">
+                    <h3>HTML</h3>
+                    <P>Structuring web pages and content</P>
+                </article>
+            </div>
+            <div class="skill-filters" role="group" aria-label="filter skills">
+                <button class="filter-button active" type="button" data-skill-filter="all">All</button>
+                <button class="filter-button" type="button" data-skill-filter="web development">Web Development</button>
+                <button class="filter-button" type="button" data-skill-filter="information">Information Studies</button>
+            </div>
+            <div class="skills-grid searchable-group" id="skillsGrid">
+                <article class="skill-card searchable-card" data-category="web">
+                    <img src="images/html5.png" alt="" loading="lazy">
+                    <h3>HTML5</h3>
+                    <P>Structiure web pages and content</P>
+                </article>
+
+                <article class="skill-card searchable-card" data-category="web">
+                    <img src="images/CSS3.png" alt="" loading="lazy">
+                    <h3>CSS</h3>
+                    <P>Styling and responsive web layouts.</P>
+                </article>
+
+                <article class="skill-card searchable-card" data-category="web">
+                    <img src="images/js.jpeg" alt="" loading="lazy">
+                    <h3>JavaScript</h3>
+                    <p>Adding interaction and behaviour to websites.</p>
+                </article>
+
+                <article class="skill-card searchable-card" data-category="web">
+                    <img src="images/react.png" alt="" loading="lazy">
+                    <h3>React</h3>
+                    <p>Learning component-based user interfaces.</p>
+                </article>
+                <article>
+                    <img src="images/node.png" alt="" loading="lazy">
+                    <h3>Node.js</h3>
+                    <p>Exploring JavaScript for server-side development.</p>
+                </article>
+                <article class="skill-card searchable-card" data-category="web">
+                    <div class="skill-placeholder" aria-hidden="true">Py</div>
+                    <h3>Python</h3>
+                    <p>Programming fundamentals and problems solving.</p>
+                </article>
+                <article>
+                    <img>
+                    <h3>Django</h3>
+                    <p>Exploring Python-based web development</p>
+                </article>
+
+                <article class="skill-card searchable-card" data-category="web">
+                    <img src="images/Kotlin.jpg" alt="" loading="lazy">
+                    <h3>Kotlin</h3>
+                    <p>Learning the foundations of Kotlin development</p>
+                </article>
+
+                <article class="skill-card searchable-card" data-category="web">
+                    <img>
+                    <h3>PHP</h3>
+                    <P>Understanding server-side web programming</P>
+                </article>
+
+                <article class="skill-card searchable-card" data-category="information">
+                    <div class="skill-placeholder" aria-hidden="true">RM</div>
+                    <h3>Records Management</h3>
+                    <p>Managing records through their life cycle.</p>
+                </article>
+
+                <article class="skill-card searchable-card" data-category="information">
+                    <div class="skill-placeholder" aria-hidden="true">AM</div>
+                    <h3>CBET TRAINING</h3>
+                    <P>Developing competency-based training skills.</P>
+                </article>
+            </div>
+        </section>
+        <section>
+            <div>
+                <p class="section-heading">SELECTED WORK</p>
+                <h2>Projects & Practice</h2>
+                <p>A space to present practical work from my 
+                    information studies and digital learning journey.
+                </p>
+            </div>
+
+            <div class="project-filters" role="group" aria-label="Filter projects">
+                <button class="filter-button active" type="button" data-project-filter="all">All</button>
+                <button class="filter-button" type="button" data-project-filter="digital">Digital Skills</button>
+                <button class="filter-button" type="button" data-project-filter="information">Information Studies</button>
+                <button class="filter-button" type="button" data-project-filter="training">Training</button>
+            </div>
+
+                        <div class="project-grid searchable-group" id="projectGrid">
+                <article class="project-card searchable-card" data-category="digital">
+                    <div class="project-visual project-visual-blue" aria-hidden="true">01</div>
+                    <div class="project-body">
+                        <span class="project-category">Digital skills</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A practical project for presenting my background, skills and learning progress using HTML, CSS and JavaScript.</p>
+                        <button class="text-button project-details-button" type="button"
+                            data-title="Personal Portfolio Website"
+                            data-description="This portfolio is a practical web development exercise. It brings together semantic HTML, responsive CSS and JavaScript interactions such as theme switching, navigation controls and content filtering.">
+                            View project details →
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card searchable-card" data-category="information">
+                    <div class="project-visual project-visual-green" aria-hidden="true">02</div>
+                    <div class="project-body">
+                        <span class="project-category">Information studies</span>
+                        <h3>Digital Records & Archives Learning</h3>
+                        <p>Learning content and activities focused on the creation, organisation, storage, preservation and access of digital records.</p>
+                        <button class="text-button project-details-button" type="button"
+                            data-title="Digital Records and Archives Learning"
+                            data-description="This learning area explores digital records and archives management, including classification, storage, retrieval, preservation, security and authenticity. Add links to your learning materials or Gnomio course when ready.">
+                            View project details →
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card searchable-card" data-category="training">
+                    <div class="project-visual project-visual-purple" aria-hidden="true">03</div>
+                    <div class="project-body">
+                        <span class="project-category">Training</span>
+                        <h3>CBET Training Practice</h3>
+                        <p>Developing lesson plans, learning outcomes, teaching strategies and assessment activities as part of pedagogical training.</p>
+                        <button class="text-button project-details-button" type="button"
+                            data-title="CBET Training Practice"
+                            data-description="This area can showcase selected lesson plans, learning outcomes, training resources and assessment tools developed during the Diploma in Technical Trainer programme.">
+                            View project details →
+                        </button>
+                    </div>
+                </article>
+            </div>
+            <p class="section-note">These are portfolio project descriptions. Add links, screenshots and completed work as you publish each project.</p>
         </section>
 
         <!-- Footer -->
